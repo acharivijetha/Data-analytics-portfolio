@@ -21,7 +21,7 @@ My interests include business analytics, data visualisation, business intelligen
 
 ## Completed Projects
 
-### Metro Interstate Traffic Analysis
+### [Metro Interstate Traffic Analysis](01-metro-traffic-analysis/README.md)
 - Data cleaning and preparation using Power Query
 - Traffic pattern analysis and visualisation
 - Interactive Excel dashboard
